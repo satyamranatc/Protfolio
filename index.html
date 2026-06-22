@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akanksha Pandey | Software Engineer & Web Developer</title>
+  <meta name="description" content="Portfolio of Akanksha Pandey, MCA student, Python developer, and web builder specializing in scalable backend architectures and dynamic user experiences.">
+  
+  <!-- Preload Styles / Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Noise & Glows -->
+  <div class="noise-overlay"></div>
+  <div class="glow-blob blob-1"></div>
+  <div class="glow-blob blob-2"></div>
+  <div class="glow-blob blob-3"></div>
+
+  <!-- Page Loader -->
+  <div id="loader" class="loader-container">
+    <div class="loader-content">
+      <div class="loader-logo">AP</div>
+      <div class="loader-bar-bg">
+        <div class="loader-bar"></div>
+      </div>
+      <span class="loader-text">Loading Developer Profile...</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-symbol">&lt;</span>Akanksha<span class="logo-dot">.</span><span class="logo-symbol">/&gt;</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Command Palette Trigger Badge -->
+        <button class="cmd-k-trigger" id="cmdKTrigger" aria-label="Open Command Palette">
+          <span class="cmd-k-text">Cmd K</span>
+          <kbd>⌘K</kbd>
+        </button>
+
+        <!-- Theme Toggle Button -->
+        <div class="theme-dropdown-container">
+          <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme">
+            <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </button>
+          <div class="theme-menu" id="themeMenu">
+            <button data-theme-val="dark" class="theme-menu-item active">Dark</button>
+            <button data-theme-val="light" class="theme-menu-item">Light</button>
+            <button data-theme-val="system" class="theme-menu-item">System</button>
+          </div>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </header>
+
+  <!-- Mobile Overlay Navigation -->
+  <div class="mobile-nav-menu" id="mobileNavMenu">
+    <nav class="mobile-nav-links">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#education" class="mobile-link">Education</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </nav>
+  </div>
+
+  <main class="main-content">
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-intro">
+          <span class="hero-badge">Available for Internships & Full-time Roles</span>
+          <h1 class="hero-headline">Building software that transforms ideas into digital experiences.</h1>
+          
+          <div class="hero-meta">
+            <h2 class="hero-name">Akanksha Pandey</h2>
+            <p class="hero-subtext">MCA Candidate • Software Engineer • Python & Web Developer</p>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <a href="Cv.md" class="btn btn-tertiary" download="Akanksha_Pandey_Resume.md">
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>Resume</span>
+            </a>
+          </div>
+
+          <!-- Trust Stack / Tech Banner -->
+          <div class="hero-trust">
+            <span class="trust-title">Core Stack</span>
+            <div class="trust-icons">
+              <span class="trust-tag">Python</span>
+              <span class="trust-tag">JavaScript (ES6+)</span>
+              <span class="trust-tag">React.js</span>
+              <span class="trust-tag">Flask / FastAPI</span>
+              <span class="trust-tag">SQL & PostgreSQL</span>
+              <span class="trust-tag">Git & Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-glow-glow"></div>
+          <div class="visual-interactive-box">
+            <img src="profile_photo.png" alt="Akanksha Pandey" class="hero-bg-image">
+            <!-- Simulated Tech Stack Cube or Interactive Node Grid -->
+            <div class="interactive-nodes" id="nodeCanvasContainer">
+              <canvas id="heroCanvas"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Animated Scroll Down Indicator -->
+      <a href="#about" class="scroll-down-arrow" aria-label="Scroll to About Section">
+        <span class="scroll-arrow-text">Explore</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- About & Terminal Section -->
+    <section id="about" class="about-section section-padding">
+      <div class="container">
+        <div class="section-header reveal-in">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Blending computer science theory with full-stack execution.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Story Presentation -->
+          <div class="about-bio reveal-in">
+            <div class="avatar-wrapper">
+              <img src="profile_photo.png" alt="Akanksha Pandey" class="avatar-img">
+              <div class="avatar-ring"></div>
+            </div>
+            
+            <h3 class="bio-greeting">Driven MCA Candidate & Software Builder</h3>
+            <p class="bio-text">
+              I am currently pursuing my <strong>Master of Computer Applications (MCA)</strong> at Awadhesh Pratap Singh University. My path in computer science is defined by a relentless drive to understand the inner workings of scalable systems and translate them into intuitive digital solutions.
+            </p>
+            <p class="bio-text">
+              With a solid foundation from my <strong>B.Sc. in Computer Science</strong> (graduating with an 8.0 CGPA), I have cultivated deep capabilities in object-oriented python structures, REST APIs, and database engineering. Beyond writing clean code, I enjoy mentoring peers in programming fundamentals, leading collaborative study labs, and solving complex algorithmic challenges.
+            </p>
+            <p class="bio-text">
+              My engineering philosophy focuses on efficiency, clear documentation, and strict adherence to architectural principles. Whether optimizing SQL query paths or composing reactive components, I build with attention to detail.
+            </p>
+          </div>
+
+          <!-- Terminal Component -->
+          <div class="about-terminal-container reveal-in delay-200">
+            <div class="terminal-window">
+              <div class="terminal-header">
+                <div class="terminal-buttons">
+                  <span class="terminal-btn close"></span>
+                  <span class="terminal-btn minimize"></span>
+                  <span class="terminal-btn expand"></span>
+                </div>
+                <div class="terminal-title">bash - guest@akanksha-pandey.dev</div>
+              </div>
+              <div class="terminal-body" id="terminalBody">
+                <div class="terminal-line"><span class="terminal-prompt">$</span> <span class="typed-command" data-cmd="whoami">whoami</span></div>
+                <div class="terminal-output text-glow">
+                  <strong>Akanksha Pandey</strong><br>
+                  MCA Student & Software Engineer Candidate<br>
+                  Focus: Python Developer | Web Architect | Peer Educator
+                </div>
+                
+                <div class="terminal-line"><span class="terminal-prompt">$</span> <span class="typed-command" data-cmd="cat core_skills.json">cat core_skills.json</span></div>
+                <div class="terminal-output">
+<pre class="terminal-json">{
+  "languages": ["Python", "JavaScript", "SQL"],
+  "backend": ["Flask", "FastAPI", "RESTful APIs", "OOP"],
+  "databases": ["PostgreSQL", "MySQL", "SQLite"],
+  "tools": ["Git", "Docker", "VS Code", "Postman"]
+}</pre>
+                </div>
+
+                <div class="terminal-line"><span class="terminal-prompt">$</span> <span class="typed-command" data-cmd="uptime">uptime</span></div>
+                <div class="terminal-output">
+                  up 200+ LeetCode problems solved, continuous learning mode active.
+                </div>
+
+                <div class="terminal-line input-line">
+                  <span class="terminal-prompt">$</span>
+                  <span class="terminal-input-cursor"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects (Case Studies) Section -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="container">
+        <div class="section-header reveal-in">
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Real-world applications built with clean code and explicit architecture.</p>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- Project 1: Expense Tracker -->
+          <article class="project-card reveal-in">
+            <div class="project-visual bg-gradient-orange">
+              <img src="https://cdn.dribbble.com/userupload/10784189/file/original-90e9cdc8fcdb98ea786960f59502e1fc.png?resize=1504x1254&vertical=center" alt="Expense Tracker Dashboard" class="project-thumbnail">
+            </div>
+            
+            <div class="project-info">
+              <span class="project-category">Web Application & API</span>
+              <h3 class="project-name">Expense Tracker Dashboard</h3>
+              
+              <div class="case-study-details">
+                <div class="case-spec">
+                  <strong>Problem:</strong>
+                  <p>Difficulty tracking day-to-day spending patterns, lack of real-time insights, and messy transaction logging.</p>
+                </div>
+                <div class="case-spec">
+                  <strong>Solution:</strong>
+                  <p>Developed a Flask-powered web application using SQLite. Engineered REST APIs for transaction management and built structured visual analytics charts.</p>
+                </div>
+                <div class="case-spec">
+                  <strong>Impact:</strong>
+                  <p>Created a highly responsive interface with secure local session authentication, reducing manual expense input overhead.</p>
+                </div>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Chart.js</span>
+                <span class="tag">REST API</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/yourusername" class="project-link-btn" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  <span>Repository</span>
+                </a>
+                <a href="#contact" class="project-link-btn primary-accent">
+                  <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  <span>Request Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Student Management System -->
+          <article class="project-card reveal-in">
+            <div class="project-visual bg-gradient-blue">
+              <img src="https://cdn.dribbble.com/userupload/43360309/file/original-590e7007ca31ea0de3ca5c20b7d90210.png?resize=1504x1092&vertical=center" alt="EduManage CRUD Engine" class="project-thumbnail">
+            </div>
+            
+            <div class="project-info">
+              <span class="project-category">Database & CRUD System</span>
+              <h3 class="project-name">EduManage CRUD Engine</h3>
+              
+              <div class="case-study-details">
+                <div class="case-spec">
+                  <strong>Problem:</strong>
+                  <p>Academic record keepers tracking student files manually or through slow spreadsheets, resulting in data loss and delayed reports.</p>
+                </div>
+                <div class="case-spec">
+                  <strong>Solution:</strong>
+                  <p>Engineered an object-oriented Python CRUD database application integrated with MySQL. Added dynamic filters, custom report generation, and structured search queries.</p>
+                </div>
+                <div class="case-spec">
+                  <strong>Impact:</strong>
+                  <p>Accelerated search speeds, minimized entry duplicate errors, and centralized secure student information storage.</p>
+                </div>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">OOP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">SQL Optimization</span>
+                <span class="tag">DB Connectivity</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/yourusername" class="project-link-btn" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  <span>Repository</span>
+                </a>
+                <a href="#contact" class="project-link-btn primary-accent">
+                  <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  <span>Request Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Weather Dashboard -->
+          <article class="project-card reveal-in">
+            <div class="project-visual bg-gradient-purple">
+              <img src="https://cdn.dribbble.com/userupload/44266013/file/118938a4d670d9c97e2e58789e9fe38b.png?resize=2048x1536&vertical=center" alt="AeroWeather Dashboard" class="project-thumbnail">
+            </div>
+            
+            <div class="project-info">
+              <span class="project-category">API Integration</span>
+              <h3 class="project-name">AeroWeather Dashboard</h3>
+              
+              <div class="case-study-details">
+                <div class="case-spec">
+                  <strong>Problem:</strong>
+                  <p>Unstable third-party API queries causing application crashes and poorly formatted data payloads on slow mobile networks.</p>
+                </div>
+                <div class="case-spec">
+                  <strong>Solution:</strong>
+                  <p>Constructed a weather information interface connecting the OpenWeather REST API. Implemented fault-tolerant exception handling, JSON data parsers, and custom caching.</p>
+                </div>
+                <div class="case-spec">
+                  <strong>Impact:</strong>
+                  <p>Eliminated interface failures from empty payloads and optimized response load times by handling timeouts gracefully.</p>
+                </div>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">REST API</span>
+                <span class="tag">OpenWeather API</span>
+                <span class="tag">Exception Handling</span>
+                <span class="tag">JSON Parsing</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/yourusername" class="project-link-btn" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  <span>Repository</span>
+                </a>
+                <a href="#contact" class="project-link-btn primary-accent">
+                  <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  <span>Request Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="container">
+        <div class="section-header reveal-in">
+          <h2 class="section-title">Technical Competence</h2>
+          <p class="section-subtitle">Structured proficiencies organized by engineering subdomain.</p>
+        </div>
+
+        <div class="skills-grid">
+          
+          <!-- Category 1: Languages -->
+          <div class="skill-category-card reveal-in">
+            <div class="skill-cat-header">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" class="skill-cat-icon"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              <h3>Programming Languages</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Python <span>(Core, OOP, Packages)</span></li>
+              <li>JavaScript <span>(ES6+, DOM, Fetch)</span></li>
+              <li>SQL <span>(PostgreSQL, MySQL, DDL/DML)</span></li>
+            </ul>
+          </div>
+
+          <!-- Category 2: Backend Development -->
+          <div class="skill-category-card reveal-in">
+            <div class="skill-cat-header">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" class="skill-cat-icon"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+              <h3>Backend Architectures</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Flask / FastAPI <span>(Routing, Middlewares)</span></li>
+              <li>REST API Integration <span>(Postman testing)</span></li>
+              <li>Object-Oriented Design <span>(Abstraction, Inheritance)</span></li>
+              <li>Exception & File Handling <span>(Fault Tolerance)</span></li>
+            </ul>
+          </div>
+
+          <!-- Category 3: Frontend Development -->
+          <div class="skill-category-card reveal-in">
+            <div class="skill-cat-header">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" class="skill-cat-icon"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              <h3>Frontend Interface</h3>
+            </div>
+            <ul class="skill-list">
+              <li>HTML5 & Semantic Structure</li>
+              <li>CSS3 & Modern Layouts <span>(Grid, Flexbox)</span></li>
+              <li>React.js <span>(Component Lifecycle, Hooks)</span></li>
+              <li>Responsive Design <span>(Mobile-first focus)</span></li>
+            </ul>
+          </div>
+
+          <!-- Category 4: Databases -->
+          <div class="skill-category-card reveal-in">
+            <div class="skill-cat-header">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" class="skill-cat-icon"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+              <h3>Database Engineering</h3>
+            </div>
+            <ul class="skill-list">
+              <li>MySQL <span>(Server management, schema design)</span></li>
+              <li>PostgreSQL <span>(Relational constraints)</span></li>
+              <li>SQLite <span>(Local storage optimization)</span></li>
+              <li>MongoDB Basics <span>(Document modeling)</span></li>
+            </ul>
+          </div>
+
+          <!-- Category 5: DevOps & Linux -->
+          <div class="skill-category-card reveal-in">
+            <div class="skill-cat-header">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" class="skill-cat-icon"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+              <h3>DevOps & Environments</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Git & GitHub <span>(Branching, PR reviews)</span></li>
+              <li>Docker <span>(Basic containerization, Dockerfiles)</span></li>
+              <li>Linux Command Line <span>(Basic shell scripting)</span></li>
+              <li>Virtual Environments <span>(pipenv, venv)</span></li>
+            </ul>
+          </div>
+
+          <!-- Category 6: CS Fundamentals -->
+          <div class="skill-category-card reveal-in">
+            <div class="skill-cat-header">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" class="skill-cat-icon"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              <h3>CS Foundations</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Data Structures & Algorithms <span>(DSA)</span></li>
+              <li>Database Management Systems <span>(DBMS)</span></li>
+              <li>Operating Systems <span>(Concurrency, Processes)</span></li>
+              <li>Computer Networks <span>(HTTP, TCP/IP)</span></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="experience-section section-padding">
+      <div class="container">
+        <div class="section-header reveal-in">
+          <h2 class="section-title">Developer Timeline</h2>
+          <p class="section-subtitle">Academic projects, technical mentoring, and open-source explorations.</p>
+        </div>
+
+        <div class="timeline">
+          
+          <!-- Experience Card 1 -->
+          <div class="timeline-item reveal-in">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2024 - Present</span>
+              <h3 class="role-title">Independent Full-Stack Developer</h3>
+              <h4 class="company-name">Self-Directed & Academic Projects</h4>
+              <p class="timeline-description">
+                Designing, documenting, and implementing modular software applications in Python. Building REST endpoints with Flask/FastAPI, schema definitions in MySQL/PostgreSQL, and tracking changes using Git. Solved 200+ algorithm challenges to strengthen structural engineering habits.
+              </p>
+            </div>
+          </div>
+
+          <!-- Experience Card 2 -->
+          <div class="timeline-item reveal-in">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2021 - 2024</span>
+              <h3 class="role-title">Technical Mentor & Peer Lead</h3>
+              <h4 class="company-name">Computer Science Study Labs</h4>
+              <p class="timeline-description">
+                Coordinated peer code reviews and study panels during B.Sc (CS). Assisted fellow students in understanding OOP concepts, debugging database connection issues, configuring python virtual environments, and resolving merge conflicts in Git.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Education Section -->
+    <section id="education" class="edu-achieve-section section-padding">
+      <div class="container">
+        <div class="edu-achieve-grid">
+          
+          <!-- Left Column: Education -->
+          <div class="education-block reveal-in">
+            <div class="section-header-small">
+              <h2 class="section-title-small">Education</h2>
+            </div>
+            
+            <div class="edu-cards-list">
+              <!-- MCA -->
+              <div class="edu-card">
+                <div class="edu-card-hdr">
+                  <h3>Master of Computer Applications (MCA)</h3>
+                  <span class="edu-year">2024 – Present</span>
+                </div>
+                <p class="edu-inst">Awadhesh Pratap Singh University, Rewa</p>
+                <p class="edu-details">Core study areas: Software Engineering, DBMS, Computer Networks, Advanced Web Tech.</p>
+              </div>
+
+              <!-- BSc -->
+              <div class="edu-card">
+                <div class="edu-card-hdr">
+                  <h3>B.Sc. (Computer Science)</h3>
+                  <span class="edu-year">2021 – 2024</span>
+                </div>
+                <p class="edu-inst">Awadhesh Pratap Singh University, Rewa</p>
+                <p class="edu-details">Graduated with a CGPA of <strong>8.0 / 10</strong>. Foundation in discrete math, data structures, and OOP.</p>
+              </div>
+
+              <!-- High School XII -->
+              <div class="edu-card">
+                <div class="edu-card-hdr">
+                  <h3>Class XII (CBSE)</h3>
+                  <span class="edu-year">2020 – 2021</span>
+                </div>
+                <p class="edu-inst">Kendriya Vidyalaya, Rewa</p>
+                <p class="edu-details">Major: Physics, Chemistry, Mathematics. Grade: <strong>74.8%</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Achievements & Certs -->
+          <div class="achievements-block reveal-in delay-200">
+            <div class="section-header-small">
+              <h2 class="section-title-small">Proof of Capability</h2>
+            </div>
+
+            <!-- Stats Counters -->
+            <div class="stats-counters-grid">
+              <div class="stat-card">
+                <span class="stat-num" data-target="200">0</span><span class="stat-plus">+</span>
+                <p class="stat-lbl">Algorithmic Problems Solved</p>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num" data-target="15">0</span><span class="stat-plus">+</span>
+                <p class="stat-lbl">GitHub Repositories</p>
+              </div>
+            </div>
+
+            <!-- Certifications List -->
+            <div class="certifications-container">
+              <h3>Professional Credentials</h3>
+              
+              <div class="cert-item">
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" class="cert-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <div class="cert-info">
+                  <h4>Python Programming Specialist</h4>
+                  <p>Covers Python Fundamentals, Object-Oriented Structures, and SQL Database Connectivity.</p>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" class="cert-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <div class="cert-info">
+                  <h4>Tally Prime with GST Certificate</h4>
+                  <p>Agastya Computer & IT • Completed Jan 2023 – Jun 2023</p>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" class="cert-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <div class="cert-info">
+                  <h4>CPCT (Computer Proficiency Certification)</h4>
+                  <p>Certified in system fundamentals and office administration tools.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="section-header reveal-in">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Looking for an internship, open-source partnership, or full-time role? Let's talk.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Form Info -->
+          <div class="contact-info reveal-in">
+            <h3 class="contact-heading">Let's build something exceptional together</h3>
+            <p class="contact-desc">
+              I am open to software development internship opportunities, junior engineer roles, or writing code for interesting web utilities. Drop a line, and let's coordinate.
+            </p>
+
+            <div class="contact-methods">
+              <a href="mailto:akankshapande05@gmail.com" class="method-card">
+                <div class="method-icon-box">
+                  <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="method-text">
+                  <span>Email Me</span>
+                  <strong>akankshapande05@gmail.com</strong>
+                </div>
+              </a>
+
+              <a href="https://linkedin.com/in/akanksha-pandey-335127346" target="_blank" rel="noopener noreferrer" class="method-card">
+                <div class="method-icon-box">
+                  <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </div>
+                <div class="method-text">
+                  <span>LinkedIn Connect</span>
+                  <strong>akanksha-pandey-335127346</strong>
+                </div>
+              </a>
+
+              <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="method-card">
+                <div class="method-icon-box">
+                  <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </div>
+                <div class="method-text">
+                  <span>GitHub Profile</span>
+                  <strong>github.com/yourusername</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Form Interface -->
+          <form class="contact-form reveal-in delay-200" id="contactForm">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="formName">Full Name</label>
+                <input type="text" id="formName" name="name" required placeholder="Jane Doe">
+              </div>
+              <div class="form-group">
+                <label for="formEmail">Email Address</label>
+                <input type="email" id="formEmail" name="email" required placeholder="jane@example.com">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="formSubject">Subject</label>
+              <input type="text" id="formSubject" name="subject" required placeholder="Internship Opportunity / Project Query">
+            </div>
+
+            <div class="form-group">
+              <label for="formMessage">Message</label>
+              <textarea id="formMessage" name="message" rows="5" required placeholder="Tell me about your project or role details..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+            
+            <!-- Success/Error alert box -->
+            <div class="form-status-alert" id="formStatusAlert"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">&lt;Akanksha /&gt;</span>
+        <p>Crafting software with precision and scale.</p>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; 2026 Akanksha Pandey. Built with HTML, CSS, and Vanilla JS.</p>
+        <a href="#hero" class="back-to-top-btn" aria-label="Scroll Back to Top">
+          <span>Back to top</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Command Palette Modal -->
+  <div class="cmd-palette-backdrop" id="cmdPalette">
+    <div class="cmd-palette-modal">
+      <div class="cmd-palette-search-container">
+        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" class="cmd-search-icon"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="cmdSearchInput" placeholder="Type a command or search section..." autocomplete="off">
+        <button class="cmd-close-btn" id="cmdCloseBtn" aria-label="Close Command Palette">ESC</button>
+      </div>
+      <div class="cmd-palette-list" id="cmdPaletteList">
+        <div class="cmd-section-title">Navigation</div>
+        <button class="cmd-item" data-action="scroll-to" data-target="#about">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <span>Go to About Me</span>
+          <kbd>G A</kbd>
+        </button>
+        <button class="cmd-item" data-action="scroll-to" data-target="#projects">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          <span>Go to Featured Projects</span>
+          <kbd>G P</kbd>
+        </button>
+        <button class="cmd-item" data-action="scroll-to" data-target="#skills">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          <span>Go to Technical Skills</span>
+          <kbd>G S</kbd>
+        </button>
+        <button class="cmd-item" data-action="scroll-to" data-target="#experience">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          <span>Go to Timeline</span>
+          <kbd>G T</kbd>
+        </button>
+        <button class="cmd-item" data-action="scroll-to" data-target="#education">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+          <span>Go to Education & Stats</span>
+          <kbd>G E</kbd>
+        </button>
+        <button class="cmd-item" data-action="scroll-to" data-target="#contact">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Go to Contact</span>
+          <kbd>G C</kbd>
+        </button>
+
+        <div class="cmd-section-title">Preferences & Actions</div>
+        <button class="cmd-item" data-action="toggle-theme" data-theme-val="light">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line></svg>
+          <span>Set Theme to Light Mode</span>
+          <kbd>T L</kbd>
+        </button>
+        <button class="cmd-item" data-action="toggle-theme" data-theme-val="dark">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <span>Set Theme to Dark Mode</span>
+          <kbd>T D</kbd>
+        </button>
+        <button class="cmd-item" data-action="download-resume">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          <span>Download Resume</span>
+          <kbd>D R</kbd>
+        </button>
+      </div>
+      <div class="cmd-palette-footer">
+        <span>Use <kbd>↑</kbd><kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to select, <kbd>ESC</kbd> to dismiss.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- GSAP & ScrollTrigger Plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
